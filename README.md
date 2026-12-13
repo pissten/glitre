@@ -18,9 +18,13 @@ Prisene er ment for styring hjemme. De kan avvike litt fra fakturaen.
 
 ## Installere
 
-Kopier mappen `custom_components/glitre` til `config/custom_components/glitre` på Home Assistant-maskinen.
+[![Åpne repoet i HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=pissten&repository=glitre&category=integration)
 
-Start Home Assistant på nytt. Gå til **Innstillinger → Enheter og tjenester → Legg til integrasjon**, og søk etter **Glitre Nett**.
+I HACS: søk etter **Glitre Nett**, last ned, og start Home Assistant på nytt.
+
+Du kan også kopiere mappen `custom_components/glitre` til `config/custom_components/glitre` og starte på nytt.
+
+Gå deretter til **Innstillinger → Enheter og tjenester → Legg til integrasjon**, og søk etter **Glitre Nett**.
 
 Nøkkelen sjekkes med en gang. Feil nøkkel eller ukjent målepunkt blir avvist før noe lagres. Nøkkelen blir liggende i Home Assistant, ikke i dette repoet.
 

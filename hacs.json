@@ -1,5 +1,7 @@
 {
   "name": "Glitre Nett",
+  "render_readme": true,
+  "country": "NO",
   "homeassistant": "2025.1.0",
   "hacs": "2.0.1"
 }
