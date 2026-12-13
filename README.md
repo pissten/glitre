@@ -22,7 +22,7 @@ Kopier mappen `custom_components/glitre` til `config/custom_components/glitre` p
 
 Start Home Assistant på nytt. Gå til **Innstillinger → Enheter og tjenester → Legg til integrasjon**, og søk etter **Glitre Nett**.
 
-Nøkkelen sjekkes med en gang. Feil nøkkel eller ukjent målepunkt blir avvist før noe lagres.
+Nøkkelen sjekkes med en gang. Feil nøkkel eller ukjent målepunkt blir avvist før noe lagres. Nøkkelen blir liggende i Home Assistant, ikke i dette repoet.
 
 ## Oppdatering
 

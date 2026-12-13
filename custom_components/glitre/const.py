@@ -13,8 +13,7 @@ UPDATE_INTERVAL = timedelta(hours=6)
 
 LOGGER: Logger = getLogger(__package__)
 
-# Offisiell adresse fra Glitre Nett, deretter den eldre gatewayen.
+# Adressen som står på glitrenett.no. Nøkkelen sendes bare hit.
 API_URLS: tuple[str, ...] = (
     "https://api.aenergi.no/Glitrenett/gridtariff/api/1/tariffquery/meteringpointsgridtariffs",
-    "https://apigw.glitreenergi-nett.no/api/nettleie-for-styring/api/1/tariffquery/meteringpointsgridtariffs",
 )
