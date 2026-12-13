@@ -1,0 +1,12 @@
+{
+  "domain": "glitre",
+  "name": "Glitre Nett",
+  "codeowners": ["@pissten"],
+  "config_flow": true,
+  "documentation": "https://github.com/pissten/glitre",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/pissten/glitre/issues",
+  "requirements": [],
+  "version": "0.2.0"
+}

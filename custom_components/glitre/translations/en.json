@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "API key from Glitre Nett, and the metering point id from your invoice (16–18 digits).",
+        "data": {
+          "api_key": "API key",
+          "metering_point_id": "Metering point ID"
+        }
+      },
+      "reauth_confirm": {
+        "description": "The API key was rejected. Paste a new key for this metering point.",
+        "data": {
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "auth": "The API key was rejected.",
+      "connection": "Could not reach Glitre Nett.",
+      "invalid_metering_point": "The metering point was not found. Check the id.",
+      "unknown": "Unknown error."
+    },
+    "abort": {
+      "already_configured": "This metering point is already added.",
+      "reauth_successful": "The API key was updated.",
+      "reauth_failed": "Could not update the API key."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "energy_price": {
+        "name": "Energy charge"
+      },
+      "capacity_price": {
+        "name": "Capacity charge"
+      }
+    }
+  }
+}

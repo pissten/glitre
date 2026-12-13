@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "API-nøkkel fra Glitre Nett, og målepunkt-ID fra fakturaen (16–18 siffer).",
+        "data": {
+          "api_key": "API-nøkkel",
+          "metering_point_id": "Målepunkt-ID"
+        }
+      },
+      "reauth_confirm": {
+        "description": "API-nøkkelen ble avvist. Lim inn en ny nøkkel for dette målepunktet.",
+        "data": {
+          "api_key": "API-nøkkel"
+        }
+      }
+    },
+    "error": {
+      "auth": "API-nøkkelen ble avvist.",
+      "connection": "Fikk ikke kontakt med Glitre Nett.",
+      "invalid_metering_point": "Målepunktet ble ikke funnet. Sjekk ID-en.",
+      "unknown": "Ukjent feil."
+    },
+    "abort": {
+      "already_configured": "Dette målepunktet er allerede lagt til.",
+      "reauth_successful": "API-nøkkelen er oppdatert.",
+      "reauth_failed": "Kunne ikke oppdatere API-nøkkelen."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "energy_price": {
+        "name": "Energiledd"
+      },
+      "capacity_price": {
+        "name": "Kapasitetsledd"
+      }
+    }
+  }
+}
