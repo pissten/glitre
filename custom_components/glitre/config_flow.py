@@ -24,10 +24,6 @@ class GlitreConfigFlow(ConfigFlow, domain=DOMAIN):
 
     VERSION = 1
 
-    def __init__(self) -> None:
-        """Ingen felter er fylt ut før flyten starter."""
-        self._reauth_entry_id: str | None = None
-
     async def async_step_user(
         self,
         user_input: dict[str, Any] | None = None,
@@ -69,7 +65,6 @@ class GlitreConfigFlow(ConfigFlow, domain=DOMAIN):
     ) -> ConfigFlowResult:
         """Home Assistant ber om ny nøkkel."""
         del entry_data
-        self._reauth_entry_id = self.context.get("entry_id")
         return await self.async_step_reauth_confirm()
 
     async def async_step_reauth_confirm(
@@ -78,7 +73,8 @@ class GlitreConfigFlow(ConfigFlow, domain=DOMAIN):
     ) -> ConfigFlowResult:
         """Bytt API-nøkkel på et målepunkt som allerede er lagt inn."""
         errors: dict[str, str] = {}
-        entry = self.hass.config_entries.async_get_entry(self._reauth_entry_id or "")
+        entry_id = self.context.get("entry_id")
+        entry = self.hass.config_entries.async_get_entry(entry_id or "")
         if entry is None:
             return self.async_abort(reason="reauth_failed")
         if user_input is not None:
