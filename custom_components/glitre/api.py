@@ -101,7 +101,7 @@ class GlitreApi:
         headers = {
             "X-API-Key": self._api_key,
             "Accept": "application/json",
-            "User-Agent": "homeassistant-glitre/0.2.0",
+            "User-Agent": "homeassistant-glitre/0.2.3",
         }
         body = {
             "range": tariff_range,
