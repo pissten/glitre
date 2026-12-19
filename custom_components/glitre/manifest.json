@@ -1,6 +1,7 @@
 {
   "domain": "glitre",
   "name": "Glitre Nett",
+  "categories": ["energy.energy_prices"],
   "codeowners": ["@pissten"],
   "config_flow": true,
   "documentation": "https://github.com/pissten/glitre",
